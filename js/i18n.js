@@ -2,7 +2,7 @@
    To add a language: copy one block, translate it, and add an <option> in #lang in index.html. */
 window.I18N = {
   sq: {
-    "skip": "Kalo te përmbajtja",
+    "skip": "Kalo te përmbajtja", "nav.home": "Kreu", "head.cta": "Fillo një projekt",
     "nav.work": "Projektet", "nav.services": "Shërbimet", "nav.process": "Procesi", "nav.about": "Rreth meje", "nav.contact": "Kontakt",
     "hero.badge": "Në dispozicion për projekte të reja",
     "hero.title": "Faqe interneti që <em>sjellin klientë.</em>",
@@ -18,7 +18,7 @@ window.I18N = {
     "p2.tag": "Shëndetësi · Kosovë",
     "p2.desc": "Faqe për një klinikë diagnostike me disa lokacione në Kosovë: shërbimet, zgjedhësi i klinikës dhe formular rezervimi që hap WhatsApp me mesazhin e gatshëm.",
     "services.kicker": "Shërbimet", "services.title": "Çmime të qarta, pa surpriza",
-    "services.ask": "Kërko ofertë →", "services.rec": "Rekomanduar", "services.from": "nga", "services.month": "/muaj",
+    "services.ask": "Kërko ofertë", "services.rec": "Rekomanduar", "services.from": "nga", "services.month": "/muaj",
     "services.note": "Çmimet janë fillestare; kuota përfundimtare varet nga kërkesat e projektit.",
     "s1.desc": "Faqe e thjeshtë, profesionale njëfaqëshe për biznese të vogla.",
     "s2.desc": "Faqe biznesi me disa seksione ose faqe dhe funksione standarde.",
@@ -45,11 +45,12 @@ window.I18N = {
     "contact.phone": "Telefon", "contact.loc": "Mënyra e punës", "contact.locv": "Në distancë, për klientë në Evropë", "contact.wa": "Shkruaj në WhatsApp",
     "f.name": "Emri", "f.type": "Lloji i projektit", "f.choose": "Zgjidhni…", "f.other": "Tjetër", "f.msg": "Mesazhi", "f.send": "Dërgo mesazhin",
     "f.priv": "Të dhënat përdoren vetëm për t'ju përgjigjur.",
+    "f.sending": "Po dërgohet…", "f.ok": "Faleminderit! Mesazhi u dërgua. Do t'ju përgjigjem sa më shpejt.", "f.err": "Mesazhi nuk u dërgua. Shkruani direkt te", "f.or": "ose",
     "footer.privacy": "Politika e privatësisë"
   },
 
   en: {
-    "skip": "Skip to content",
+    "skip": "Skip to content", "nav.home": "Home", "head.cta": "Start a project",
     "nav.work": "Work", "nav.services": "Services", "nav.process": "Process", "nav.about": "About", "nav.contact": "Contact",
     "hero.badge": "Available for new projects",
     "hero.title": "Websites that <em>bring in customers.</em>",
@@ -65,7 +66,7 @@ window.I18N = {
     "p2.tag": "Healthcare · Kosovo",
     "p2.desc": "Website for a multi-location diagnostic clinic in Kosovo: services, a clinic selector and a booking form that opens WhatsApp with the message ready to send.",
     "services.kicker": "Services", "services.title": "Clear pricing, no surprises",
-    "services.ask": "Request a quote →", "services.rec": "Recommended", "services.from": "from", "services.month": "/month",
+    "services.ask": "Request a quote", "services.rec": "Recommended", "services.from": "from", "services.month": "/month",
     "services.note": "Prices are starting prices; the final quote depends on the project requirements.",
     "s1.desc": "Simple, professional single-page website for small businesses.",
     "s2.desc": "Multi-section or multi-page business website with standard features.",
@@ -92,11 +93,12 @@ window.I18N = {
     "contact.phone": "Phone", "contact.loc": "Way of working", "contact.locv": "Remote, serving clients across Europe", "contact.wa": "Message on WhatsApp",
     "f.name": "Name", "f.type": "Project type", "f.choose": "Select…", "f.other": "Other", "f.msg": "Message", "f.send": "Send message",
     "f.priv": "Your details are used only to reply to you.",
+    "f.sending": "Sending…", "f.ok": "Thank you! Your message was sent. I'll reply as soon as possible.", "f.err": "The message could not be sent. Please write to me directly at", "f.or": "or",
     "footer.privacy": "Privacy policy"
   },
 
   de: {
-    "skip": "Zum Inhalt springen",
+    "skip": "Zum Inhalt springen", "nav.home": "Start", "head.cta": "Projekt starten",
     "nav.work": "Projekte", "nav.services": "Leistungen", "nav.process": "Ablauf", "nav.about": "Über mich", "nav.contact": "Kontakt",
     "hero.badge": "Verfügbar für neue Projekte",
     "hero.title": "Websites, die <em>Kunden bringen.</em>",
@@ -112,7 +114,7 @@ window.I18N = {
     "p2.tag": "Gesundheit · Kosovo",
     "p2.desc": "Website für eine Diagnostikklinik mit mehreren Standorten im Kosovo: Leistungen, Klinikauswahl und ein Buchungsformular, das WhatsApp mit fertiger Nachricht öffnet.",
     "services.kicker": "Leistungen", "services.title": "Klare Preise, keine Überraschungen",
-    "services.ask": "Angebot anfragen →", "services.rec": "Empfohlen", "services.from": "ab", "services.month": "/Monat",
+    "services.ask": "Angebot anfragen", "services.rec": "Empfohlen", "services.from": "ab", "services.month": "/Monat",
     "services.note": "Die Preise sind Startpreise; das endgültige Angebot hängt von den Projektanforderungen ab.",
     "s1.desc": "Einfache, professionelle One-Page-Website für kleine Unternehmen.",
     "s2.desc": "Unternehmensseite mit mehreren Bereichen oder Seiten und Standardfunktionen.",
@@ -139,6 +141,7 @@ window.I18N = {
     "contact.phone": "Telefon", "contact.loc": "Arbeitsweise", "contact.locv": "Remote, für Kunden in ganz Europa", "contact.wa": "Per WhatsApp schreiben",
     "f.name": "Name", "f.type": "Projektart", "f.choose": "Auswählen…", "f.other": "Sonstiges", "f.msg": "Nachricht", "f.send": "Nachricht senden",
     "f.priv": "Ihre Angaben werden nur zur Beantwortung verwendet.",
+    "f.sending": "Wird gesendet …", "f.ok": "Vielen Dank! Ihre Nachricht wurde gesendet. Ich melde mich so bald wie möglich.", "f.err": "Die Nachricht konnte nicht gesendet werden. Bitte schreiben Sie mir direkt an", "f.or": "oder",
     "footer.privacy": "Datenschutz"
   }
 };

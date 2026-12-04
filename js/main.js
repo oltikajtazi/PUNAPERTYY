@@ -14,9 +14,9 @@
     root.setAttribute('data-theme', t);
     store.set('theme', t);
     var meta = $('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', t === 'dark' ? '#0d0f12' : '#f6f4ef');
+    if (meta) meta.setAttribute('content', t === 'dark' ? '#F8F7F4' : '#F8F7F4');
   }
-  themeBtn.addEventListener('click', function () {
+  if (themeBtn) themeBtn.addEventListener('click', function () {
     setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
   });
 
@@ -129,6 +129,38 @@
   $('#preview-close').addEventListener('click', closePreview);
   dlg.addEventListener('close', function () { frame.src = 'about:blank'; });
   dlg.addEventListener('click', function (e) { if (e.target === dlg) closePreview(); });
+
+  /* ---------- Contact form: send in the background, show the result in place ---------- */
+  var form = $('form[name="contact"]'), status = $('#form-status');
+  if (form && status) {
+    var tr = function (k) { var d = (window.I18N || {})[root.lang] || window.I18N.en; return d[k] || ''; };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      var btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true; btn.textContent = tr('f.sending'); status.hidden = true;
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      }).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        status.dataset.state = 'ok'; status.textContent = tr('f.ok'); form.reset();
+      }).catch(function () {
+        status.dataset.state = 'err'; status.textContent = tr('f.err') + ' ';
+        [['mailto:kajtaziolti0@gmail.com', 'kajtaziolti0@gmail.com'], ['https://wa.me/38344814971', 'WhatsApp']].forEach(function (l, i) {
+          if (i) status.append(' ' + tr('f.or') + ' ');
+          var a = document.createElement('a'); a.href = l[0]; a.textContent = l[1]; status.append(a);
+        });
+      }).then(function () {
+        btn.disabled = false; btn.textContent = tr('f.send'); status.hidden = false; status.focus();
+      });
+    });
+  }
+
+  $$('[data-service]').forEach(function (a) {
+    a.addEventListener('click', function () { var sel = $('select[name="project"]'); if (sel) sel.value = a.getAttribute('data-service'); });
+  });
 
   /* ---------- Footer year ---------- */
   var y = $('#year'); if (y) y.textContent = new Date().getFullYear();

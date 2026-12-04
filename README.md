@@ -49,3 +49,14 @@ js/i18n.js        SQ / EN / DE translations
 assets/           images
 favicon.svg  robots.txt  sitemap.xml
 ```
+
+## Contact form (important: do this once)
+The form is a Netlify Form. It sends in the background (no page reload) and shows the result under the button. If sending fails, the visitor sees your email and WhatsApp links instead.
+Messages are stored in Netlify and **emailed to you only after you set the recipient**:
+Netlify → site `olti` → **Forms** → `contact` → **Settings & notifications** → **Add notification** → **Email notification** → `kajtaziolti0@gmail.com`.
+The form only works on the deployed Netlify site (not when opening the file locally).
+
+## Portfolio screenshots
+`assets/projects/vital-clinic.jpg` and `assets/projects/rr-netzmontage.jpg` are the portfolio images. Create them from the live sites with one command (Node.js required):
+`npm i -D playwright && npx playwright install chromium && node tools/capture-screenshots.js`
+Open the two images and check the crop (the page shows the top of each image, 16:10). If you prefer another section of a site, scroll it in `tools/capture-screenshots.js` before the screenshot line.
